@@ -1,0 +1,35 @@
+/* assets/css/teesney-admin.css
+   Lightweight styling for the Teesney product metabox in WP Admin */
+.teesney-variant-block {
+  background: #fff;
+  border-radius: 4px;
+}
+
+.teesney-variant-block h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+.teesney-variant-row input[type="text"].teesney-variant-name {
+  width: 60%;
+  padding: 4px 6px;
+}
+
+.teesney-variant-row .teesney-variant-thumb {
+  margin-left: 8px;
+  vertical-align: middle;
+  display: inline-block;
+  max-height: 48px;
+  border: 1px solid #e5e5e5;
+  padding: 2px;
+  background:#fff;
+}
+
+.teesney-btn {
+  display:inline-block;
+  padding:6px 10px;
+  background:#0073aa;
+  color:#fff;
+  text-decoration:none;
+  border-radius:3px;
+}
